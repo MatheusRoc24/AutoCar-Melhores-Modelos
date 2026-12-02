@@ -2,20 +2,16 @@
 
 namespace App\Controllers;
 
-use Config\Database;
+use App\Models\MarcaModel;
 
 class Teste extends BaseController
 {
     public function index()
     {
-        try {
-            $db = Database::connect();
+        $MarcaModel = new MarcaModel();
 
-            $db->query('SELECT 1');
+        $marcas = $MarcaModel->findAll();
 
-            return 'Conexão com o banco funcionando!';
-        } catch (\Throwable $e) {
-            return '<pre>' . $e->getMessage() . "\n\n" . $e->getTraceAsString() . '</pre>';
-        }
+        return print_r($marcas);
     }
 }
