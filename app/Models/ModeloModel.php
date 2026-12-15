@@ -6,8 +6,7 @@ use CodeIgniter\Model;
 
 class ModeloModel extends Model
 {
-protected $table = 'modelo';
+    protected $table = "modelos";
 
-protected  $allowedFields = ['marca_id', 'nome'];
-
+    protected $allowedFields = ["marca_id", "nome"];
 }

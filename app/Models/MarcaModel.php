@@ -6,8 +6,8 @@ use CodeIgniter\Model;
 
 class MarcaModel extends Model
 {
-    protected $table = 'marcas';
-    protected $primaryKey = 'id';
-    
-    protected $allowedFields = ['nome'];
+    protected $table = "marcas";
+    protected $primaryKey = "id";
+
+    protected $allowedFields = ["nome"];
 }
