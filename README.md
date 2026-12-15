@@ -41,13 +41,5 @@ Acesse <http://localhost:8080/admin/login> e use o acesso de avaliação:
 
 Após entrar, use o menu do painel para gerenciar veículos, marcas, modelos e usuários. Para cadastrar outro administrador, abra **Usuários** no painel. O endereço `/admin/primeiro-acesso` serve apenas para inicializar um banco sem usuários.
 
-## O que há no banco
-
-O dump foi exportado do banco local completo, incluindo a tabela de migrações e os dados já cadastrados (5 marcas, 10 modelos, 12 veículos e 2 usuários no momento da exportação). As fotos dos veículos estão nos arquivos do repositório; o SQL guarda seus caminhos relativos.
-
-## Publicar no GitHub
-
-Envie o README, o arquivo SQL e a pasta `public/images/cars` junto com o restante do projeto. Não envie `.env`, pois ele contém as configurações locais do banco.
-
 
 
